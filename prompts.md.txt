@@ -1,0 +1,21 @@
+# 🧠 Prompts Utilizados
+
+## 🔹 Conceito básico
+- O que é inflação?
+- Explique inflação de forma simples
+
+## 🔹 Explicação aprofundada
+- Quais são as causas da inflação?
+- Como a inflação impacta a economia?
+
+## 🔹 Aplicação prática
+- Como a inflação afeta o dia a dia das pessoas?
+- Dê exemplos práticos de inflação
+
+## 🔹 Comparação
+- Qual a diferença entre inflação e deflação?
+- Compare inflação alta e inflação controlada
+
+## 🔹 Ensino
+- Explique inflação como se fosse para um iniciante
+- Explique inflação para um adolescente

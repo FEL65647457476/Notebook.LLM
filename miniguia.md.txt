@@ -1,0 +1,57 @@
+# 📘 Miniguia de Estudo: Inflação
+
+## 📌 Introdução
+A inflação é um dos principais conceitos da economia e impacta diretamente a vida das pessoas, influenciando preços, salários e investimentos.
+
+---
+
+## 📊 O que é inflação?
+Inflação é o aumento contínuo e generalizado dos preços, diminuindo o valor do dinheiro ao longo do tempo.
+
+---
+
+## ⚙️ Como funciona
+Quando há mais dinheiro circulando ou aumento de custos, os preços tendem a subir.
+
+---
+
+## 📉 Principais causas
+- Aumento da demanda
+- Aumento de custos
+- Política monetária
+
+---
+
+## 💰 Impactos no dia a dia
+- Produtos mais caros
+- Salário com menor poder de compra
+- Dificuldade de planejamento financeiro
+
+---
+
+## 📊 Índices no Brasil
+- IPCA (Índice oficial)
+- INPC
+
+---
+
+## 📖 Glossário
+
+**Inflação**: aumento dos preços  
+**Deflação**: queda dos preços  
+**IPCA**: índice oficial de inflação  
+**Poder de compra**: quantidade de bens que o dinheiro pode comprar  
+
+---
+
+## 🤖 Prompts reutilizáveis
+
+- Explique [conceito] de forma simples  
+- Dê exemplos práticos de [tema]  
+- Compare [A] e [B]  
+- Explique como ensinar [tema] para iniciantes  
+
+---
+
+## ✅ Conclusão
+O estudo da inflação é essencial para entender a economia e tomar decisões financeiras mais conscientes.

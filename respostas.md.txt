@@ -1,0 +1,42 @@
+# 📌 Respostas Geradas
+
+## 🟢 O que é inflação?
+Inflação é o aumento generalizado dos preços de bens e serviços ao longo do tempo, reduzindo o poder de compra da moeda.
+
+📚 Referências:
+- Banco Central
+- IBGE
+
+---
+
+## 🟢 Causas da inflação
+A inflação pode ocorrer por diversos fatores, como:
+- Aumento da demanda
+- Aumento nos custos de produção
+- Emissão excessiva de dinheiro
+
+📚 Referências:
+- Banco Central
+- InfoMoney
+
+---
+
+## 🟢 Impactos da inflação
+- Redução do poder de compra
+- Aumento do custo de vida
+- Impacto em investimentos
+
+📚 Referências:
+- Serasa
+- IBGE
+
+---
+
+## 🟢 Exemplo prático
+Se um produto custava R$10 e passou a custar R$12, houve inflação.
+
+---
+
+## 🟢 Inflação vs Deflação
+- Inflação: preços sobem
+- Deflação: preços caem
